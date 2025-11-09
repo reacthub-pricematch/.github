@@ -1,0 +1,2 @@
+# .github
+reacthub general documentation
